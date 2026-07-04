@@ -1,0 +1,22 @@
+id.ac.polbeng.nurulakma.gpsexampleama8
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnUpdate
+id tvLocation
+id tvLocationTitle
+id tvTitle
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string gps_location_app
+string location_coordinates
+string location_value
+string start_update
+string stop_update
+style Base_Theme_GPSExampleAma8
+style Theme_GPSExampleAma8
+xml backup_rules
+xml data_extraction_rules
